@@ -1,0 +1,145 @@
+.navbar{
+    background-color: #1E202B !important;
+    
+}
+.navbar-brand ,.nav-link {
+    color: white ;
+}
+.activee {
+    border-radius: 45%;
+    border: 2px solid #0B9AD8;
+    color:#0B9AD8
+}
+.activee:hover{
+    color:#0B9AD8
+}
+.nav-link{
+     /* padding: 8px 25px;
+  border-radius: 50px;
+    border: 2px solid #0B9AD8 ;
+    border: none; */
+    transition: all 1s;
+}
+.nav-link:hover{
+ padding: 8px 25px;
+  border-radius: 50px;
+    border: 2px solid #0B9AD8;
+    color:#0B9AD8
+}
+.nav-link:focus{
+     padding: 8px 25px;
+  border-radius: 50px;
+    border: 1px dotted white;
+   color: white;
+}
+.container img{
+    width: 120px;
+}
+.navbar-brand:hover{
+    color: white;
+}
+section .getweather{
+
+     background-image: url(../imagess/banner.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: contain; 
+background-color: #1E202B ;
+   
+}
+.getweather input{
+    background-color: #1E202B;
+    border:none;
+   
+    
+}
+.getweather input::placeholder{
+    color: gray;
+}
+.getweather button{
+    margin: 5px;
+    background-color:#0B9AD8 ;
+    color: white;
+    border: none;
+}
+.getweather button:hover{
+    background-color:#0B9AD8 ;
+}
+.getweather input:focus{
+background-color: #1E202B;
+border: none;
+box-shadow: none;
+}
+.getweather .title{
+    background-color: #2D303D;
+    color: gray;
+}
+.getweather .body{
+    background-color: #323544;
+    padding: 20PX;
+    height: 350px;
+}
+.getweather .body h2 {
+color: grey;
+font-size: 18PX;
+font-weight: 400;
+
+}
+
+.getweather .body h1{
+    color: white;
+    font-size: 90PX;
+font-weight: 400;
+}
+.getweather .body span{
+    color:#0B9AD8;
+}
+.getweather .body .icon{
+    color: grey;
+}
+.round{
+    border-radius: 12px 0 0 0;
+}
+.round3{
+    border-radius: 0 12px 0 0 ;
+}
+.title2{
+     background-color: #222530;
+    color: gray;
+}
+.getweather .body2{
+    background-color: #262936;
+}
+ .getweather .font img{
+    width: 50px;
+    padding-bottom: 20px;
+}
+.getweather .font h2{
+font-size: 27px;
+font-weight: 700;
+color: white;
+}
+
+.getweather .font h6{
+    font-size: 18px;
+    font-weight: 400;
+    color: gray;
+}
+footer{
+    background-color: #262936;
+}
+footer .icons .icon{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #222530;
+    color: #0B9AD8;
+    transition: all .5s;
+}
+footer .icons .icon:hover{
+    background-color:#0B9AD8;
+    color: white;
+}
+footer p{
+    color: gray;
+}

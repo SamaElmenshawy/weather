@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body onload="onnloud('cairo')">
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container px-5 pt-4 pb-5 text-white">
+            <img src="./imagess/logo@2x.png" class="img-fluid px-3">
+            <div class="logo d-flex flex-column gy-0">
+
+                <a class="navbar-brand" href="#">weather</a>
+                <span class="fw-lighter">tagline goes here</span>
+            </div>
+            <button class="navbar-toggler border-white " type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item">
+                        <a class="nav-link activee px-3 py-0 mx-4 rounded-pill" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-0 mx-4" href="#">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-0 mx-4" href="#">Live camera</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-0 mx-4" href="#">Photos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 py-0 mx-4" href="#">Contact</a>
+                    </li>
+
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+
+        <div class="getweather py-5">
+            <div class="input-group mb-3 w-75 m-auto bg-dark rounded-pill py-0">
+                <input oninput="search()" id="countryInput" type="text" class="form-control rounded-pill text-white" placeholder="Find Your Location..."
+                    aria-label="Recipient’s username" aria-describedby="button-addon2">
+                <button onclick="search()" class="btn btn-outline-secondary rounded-pill px-5 py-2" type="button"
+                    id="button-addon2">Find</button>
+            </div>
+
+            <div class="row d-flex w-75 m-auto py-3 gx-0 ">
+                <div class="box col-md-4">
+                    <div class="title round d-flex justify-content-between px-2  p-2">
+                        <h6 id="day">jkfgjse</h6>
+                        <h6 id="daynum">lghkegl</h6>
+                    </div>
+                    <div class="body d-flex flex-column" id="box1">
+                        <h2>fdklv</h2>
+                        <h1>465</h1>
+                        <img src="./imagess/143.png" class="img-fluid w-25">
+                        <span>mist</span>
+                        <div class=" d-flex icon">
+                            <div>
+                                <img src="./imagess/icon-umberella.png" alt="umberella">20%
+                            </div>
+                            <div class="px-4">
+                                <img src="./imagess/icon-wind.png" alt="">18Km/h
+                            </div>
+                            <div>
+                                <img src="./imagess/icon-compass.png" alt="">East
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+                <div class="box col-md-4 " >
+                    <div class="title2 d-flex justify-content-center text-center px-2  p-2">
+                        <h6 id="tomorrow">jkfgjse</h6>
+                    </div>
+                    <div class="body font body2 d-flex flex-column justify-content-center align-items-center w-100 "id="box2">
+                        <img src="./imagess/113.png" class="img-fluid ">
+                        <h2>28.5</h2>
+                        <h6>20.2°</h6>
+                        <span class="p-2">sunny</span>
+                    </div>
+                </div>
+                <div class="box col-md-4 ">
+                    <div class="title d-flex justify-content-center text-center px-2  p-2">
+                        <h6 id="after-tomorrow">jkfgjse</h6>
+                    </div>
+                    <div class="body font d-flex flex-column justify-content-center align-items-center w-100 " id="box3">
+                        <img src="./imagess/113.png" class="img-fluid ">
+                        <h2>28.5</h2>
+                        <h6>20.2°</h6>
+                        <span>sunny</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="">
+        <div class="row d-flex  py-5">
+            <div class="col-md-8  getweather  ">
+                <div class="input-group mb-3 w-75 m-auto bg-dark rounded-pill py-0">
+                    <input type="text" class="form-control rounded-pill" placeholder="Enter your email to subscribe..."
+                        aria-label="Recipient’s username" aria-describedby="button-addon2">
+                    <button class="btn btn-outline-secondary rounded-pill px-5 py-2" type="button"
+                        id="button-addon2">Subscribe</button>
+                        
+                </div>
+                <p class="container w-75 pt-3">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+
+
+
+            </div>
+
+            <div class="col-md-4">
+                <div class="icons d-flex  w-75 m-auto">
+                <div class="icon d-flex justify-content-center align-items-center ">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </div>
+                <div class="icon d-flex justify-content-center align-items-center ms-1">
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+                <div class="icon d-flex justify-content-center align-items-center ms-1">
+                    <i class="fa-brands fa-google"></i>
+                </div>
+                <div class="icon d-flex justify-content-center align-items-center ms-1">
+                    <i class="fa-brands fa-pinterest"></i>
+                </div>
+            </div>
+            </div>
+
+        </div>
+
+    </footer>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
